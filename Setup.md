@@ -26,7 +26,6 @@ run chatbot_model.py to generate chatbot-model.pkl and chatbot-data.pkl
 
 now chabot_api.py is ready for leverage.
 
- 
 
 
 
